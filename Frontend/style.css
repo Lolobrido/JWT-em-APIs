@@ -1,0 +1,121 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f0f2f5 100%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    width: 100vw;
+    background: #007bff;
+    color: #fff;
+    padding: 2rem 0 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    margin-bottom: 2rem;
+}
+
+article.container h2 {
+    color: #007bff;
+    margin-bottom: 0.5rem;
+}
+
+article.container img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 1.5rem 0 1rem 0;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+    border: 3px solid #e0e7ff;
+}
+
+
+footer {
+    width: 100vw;
+    background: #575757;
+    color: #ffffff;
+    font-size: 1.1rem;
+    text-align: center;
+    padding: 1.2rem 0 1.2rem 0;
+    letter-spacing: 0.5px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+    margin-top: auto;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    max-width: 400px;
+    width: 90vw;
+    text-align: center;
+    margin: 0 auto;
+}
+
+
+h1 {
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+h2 {
+    color: #007bff;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
+
+#login-message, #secret-message {
+    margin-top: 1rem;
+    color: red;
+}
